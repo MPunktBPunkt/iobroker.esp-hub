@@ -132,6 +132,7 @@ Flash und OTA prüfen die Familie gegen den Chip — S3-Firmware lässt sich nic
 | esp32.ergo | 0.3.26-dev | `ergo.0.3.26-dev.esp32s3.bin` |
 | esp32.pidrive | 0.4.42-dev / 0.4.31-dev | `pidrive.0.4.42-dev.ota.esp32s3.bin` (OTA) / `pidrive.0.4.31-dev.usb.esp32s3.bin` (Flash @0x0) |
 | hu-probe | 0.3.19 | `hu-probe.0.3.19.esp32s3.bin` |
+| esp32.bt-analyzer | 0.3.20 | `bt-hci-agent.0.3.20.esp32.bin` |
 
 Projektübersicht und Portal-SSIDs: [ESP32.esp-hub](https://github.com/MPunktBPunkt/ESP32.esp-hub).
 
