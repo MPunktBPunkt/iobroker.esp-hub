@@ -106,8 +106,8 @@ Einheitliches Schema (Chip-Familie am Ende):
 
 | Familie | Beispiel |
 |---|---|
-| `esp32` | `esp-hub-base.1.10.5.esp32.bin` (D1 Mini ESP32 u.ä.) |
-| `esp32s3` | `esp-hub-base.1.10.5.esp32s3.bin` |
+| `esp32` | `esp-hub-base.1.11.0.esp32.bin` (D1 Mini ESP32 u.ä.) |
+| `esp32s3` | `esp-hub-base.1.11.0.esp32s3.bin` |
 
 Kompilieren benennt die `.bin` automatisch so:
 
@@ -120,7 +120,7 @@ Flash und OTA prüfen die Familie gegen den Chip — S3-Firmware lässt sich nic
 
 | Projekt | Version | Dateien |
 |---------|---------|---------|
-| esp-hub-base | 1.10.5 | `esp-hub-base.1.10.5.esp32.bin` / `.esp32s3.bin` |
+| esp-hub-base | 1.11.0 | `esp-hub-base.1.11.0.esp32.bin` / `.esp32s3.bin` |
 | esp32.rfmonitor | 1.10.5 | `rfmonitor.1.10.5.esp32.bin` / `.esp32s3.bin` |
 | esp32.network | 1.7.0 | `network.1.7.0.esp32.bin` / `.esp32s3.bin` |
 | esp32.io-control | 1.7.0 | `io-control.1.7.0.esp32.bin` / `.esp32s3.bin` |
