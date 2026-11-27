@@ -121,6 +121,7 @@ Flash und OTA prüfen die Familie gegen den Chip — S3-Firmware lässt sich nic
 | Projekt | Version | Dateien |
 |---------|---------|---------|
 | esp-hub-base | 1.11.1 | `esp-hub-base.1.11.1.esp32.bin` / `.esp32s3.bin` |
+| esp32.wireguard | 0.1.0 | `wireguard.0.1.0.esp32.bin` / `.esp32s3.bin` |
 | esp32.rfmonitor | 1.10.5 | `rfmonitor.1.10.5.esp32.bin` / `.esp32s3.bin` |
 | esp32.network | 1.7.0 | `network.1.7.0.esp32.bin` / `.esp32s3.bin` |
 | esp32.io-control | 1.7.0 | `io-control.1.7.0.esp32.bin` / `.esp32s3.bin` |
