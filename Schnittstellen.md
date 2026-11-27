@@ -296,7 +296,7 @@ Firmware-Namen: `{name}.{version}[.usb|.ota].{family}.bin`
 | POST | `/api/pio-envs` | `{ path }` oder `{ github }` → Env-Liste |
 | POST | `/api/pio-compile` | `{ path\|github, env, name?, version? }` → PlatformIO-Build |
 | GET | `/api/pio-status` | `platformio-cli` bereit? |
-| POST | `/api/pio-install` | PlatformIO auf dem Hub-Host installieren |
+| POST | `/api/pio-install` | PlatformIO auf dem Hub-Host installieren (inkl. Preflight `python3-venv`/`pip`/`curl`, ggf. `sudo -n apt`) |
 | GET | `/api/compile-log` | gemeinsames Build-Log |
 
 Lokale PlatformIO-Pfade nur unter Allowlist (`$HOME`, `/opt`, `/home/iobroker`, `/tmp/iobroker-esphub-pio`). GitHub nur `https://github.com/…` (öffentlich).
