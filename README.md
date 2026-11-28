@@ -1,10 +1,12 @@
 # iobroker.esp-hub
 
-![Version](https://img.shields.io/badge/version-0.5.14-blue)
+![Version](https://img.shields.io/badge/version-0.5.15-blue)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Donate](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal)](https://www.paypal.com/donate/?business=martin%40bchmnn.de&currency_code=EUR)
 
 > **ESP32 & ESP8266 Hub** für ioBroker — zentrale Verwaltung, USB-Programmierung und Kompilierung direkt im Browser.
+
+
+`MPunktBPunkt ESP32 · PLATFORM`
 
 ---
 
@@ -250,15 +252,24 @@ GET  /firmware/*.bin       Firmware-Binary ausliefern
 
 ---
 
-## Lizenz
 
-GNU General Public License v3.0 © MPunktBPunkt — siehe [LICENSE](LICENSE)
+## Technical Evidence
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal)](https://www.paypal.com/donate/?business=martin%40bchmnn.de&currency_code=EUR)
+Investigation, validation and evidence:
+[MPunktBPunkt/technology-audit — iobroker-esp-hub](https://github.com/MPunktBPunkt/technology-audit/tree/main/projects/iobroker-esp-hub).
 
----
+The audit holds facts, lab evidence, limits, procedures and open questions.
 
-## Changelog
+## Releases
+
+Version history: [GitHub Releases](https://github.com/MPunktBPunkt/iobroker.esp-hub/releases).
+
+Current version: **0.5.15**
+
+## Changelog (Archiv)
+
+Aktuelle Versionen: [GitHub Releases](https://github.com/MPunktBPunkt/iobroker.esp-hub/releases). Kurzer Auszug historischer Notizen:
+
 
 ### 0.5.14
 - PlatformIO-/esptool-Install: Preflight für `python3-venv` / `pip` / `curl`, Nachziehen per `sudo -n apt-get` wenn möglich
@@ -377,3 +388,12 @@ GNU General Public License v3.0 © MPunktBPunkt — siehe [LICENSE](LICENSE)
 
 ### 0.1.0
 - Erstveröffentlichung
+
+## License & Support
+
+GNU General Public License v3.0 © MPunktBPunkt — siehe [LICENSE](LICENSE)
+
+If this project is useful, you can support development:
+
+[![Donate](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal)](https://www.paypal.com/donate/?business=martin%40bchmnn.de&currency_code=EUR)
+
