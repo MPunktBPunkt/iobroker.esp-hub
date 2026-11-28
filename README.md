@@ -72,6 +72,14 @@ Web-UI: `http://<ioBroker-IP>:8093`
 
 ---
 
+## Web Interface
+
+Live adapter dashboard (Geräte / OTA / Compile / Logs). Lab capture via Playwright — see [ESP32.esp-hub screenshot tools](https://github.com/MPunktBPunkt/ESP32.esp-hub/tree/main/tools/screenshots).
+
+![ESP-Hub dashboard](docs/screenshots/dashboard.png)
+
+---
+
 ## Konfiguration
 
 | Parameter | Standard | Beschreibung |

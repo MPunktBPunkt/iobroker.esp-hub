@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "project": "iobroker.esp-hub",
+  "shots": [
+    {
+      "name": "dashboard",
+      "output": "docs/screenshots/dashboard.png",
+      "purpose": "Geräte / fleet dashboard",
+      "url": "http://192.168.178.113:8093/",
+      "readyStrategy": "load+selector",
+      "readySelector": "#device-grid",
+      "source": "host adapter :8093",
+      "capture": "node capture.mjs --project iobroker-esp-hub"
+    }
+  ]
+}
